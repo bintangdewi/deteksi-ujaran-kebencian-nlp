@@ -1,0 +1,20 @@
+log_id,waktu,versi_model,status,alasan,teks_anonim,teks_bersih,n_token,rasio_oov,prediksi,p_bersih,p_kasar,p_ujaran_kebencian,waktu_respons_ms,umpan_balik,label_koreksi
+b195f832ff,2026-12-21T10:46:52,v1,ditolak,Input kosong. Masukkan satu tweet.,,,,,,,,,0.01,,
+47c3c69712,2026-12-21T10:46:54,v1,ditolak,Input tidak berisi kata (hanya angka/simbol/emoji).,,,,,,,,,0.09,,
+74017dc1de,2026-12-21T10:46:57,v1,ok,,"USER dasar kamu bodoh banget, otak udang",mentionuser dasar kamu bodoh banget otak udang,7,0.0,ujaran_kebencian,0.0002,0.1233,0.8765,14.61,benar,
+ae99d10447,2026-12-21T10:47:01,v1,ok,,anjir wkwk gue ketawa sampe sakit perut 😂😂,anjir wkwk gue tertawa sampai sakit perut,7,0.0,kasar,0.0438,0.9534,0.0028,5.83,benar,
+b95796d0b4,2026-12-21T10:47:05,v1,ok,,Presiden meresmikan jalan tol baru di Sumatera hari ini,presiden meresmikan jalan tol baru di sumatra hari ini,9,0.111,bersih,0.9634,0.0144,0.0222,5.23,benar,
+c40455306a,2026-12-21T10:47:09,v1,ok,,kesal banget macet terus,kesal banget macet terus,4,0.0,ujaran_kebencian,0.295,0.3328,0.3723,6.02,salah,bersih
+8a1492c802,2026-12-21T10:47:15,v1,ok,,jokowi hari ini meninjau pasar,jokowi hari ini meninjau pasar,5,0.0,ujaran_kebencian,0.4392,0.0208,0.5399,5.06,salah,bersih
+05119f262a,2026-12-21T10:47:21,v1,ok,,kampret 😂😂 ada ada aja kelakuan kucingku,kampret ada ada saja kelakuan kucingku,6,0.167,ujaran_kebencian,0.2431,0.2381,0.5188,5.95,salah,kasar
+12051a6118,2026-12-21T10:47:27,v1,ok,,j4nc0k telat lagi busnya,j4nc0k telat lagi busnya,4,0.5,bersih,0.4971,0.3723,0.1306,5.15,salah,kasar
+a860c5fd96,2026-12-21T10:47:33,v1,ok,,anjing tetangga saya lucu banget,anjing tetangga saya lucu banget,5,0.0,kasar,0.1764,0.7187,0.105,6.38,salah,bersih
+9bb35ed71b,2026-12-21T10:47:39,v1,ok,,"b4ngs4t, motor gue mogok lagi 😤",b4ngs4t motor gue mogok lagi,5,0.4,kasar,0.2731,0.7086,0.0183,8.26,benar,
+80cc249666,2026-12-21T10:47:43,v1,ok,,makan bakso enak banget 😍,makan bakso enak banget,4,0.0,bersih,0.5229,0.3988,0.0782,4.52,benar,
+8c5058b8f5,2026-12-21T10:47:47,v1,ok,,t0l0l bgt sih lu USER 🤣,t0l0l banget sih kamu mentionuser,5,0.2,ujaran_kebencian,0.0028,0.0693,0.9279,4.94,benar,
+9754e402ec,2026-12-21T10:48:40,v2,ditolak,Input kosong. Masukkan satu tweet.,,,,,,,,,0.0,,
+0be7796a6b,2026-12-21T10:48:42,v2,ok,,kampret 😂😂 ada ada aja kelakuan kucingku,kampret emoji_tertawa ada ada saja kelakuan kucingku,7,0.143,kasar,0.098,0.7406,0.1614,20.8,benar,
+e9295a4e18,2026-12-21T10:48:46,v2,ok,,j4nc0k telat lagi busnya,jancuk telat lagi busnya,4,0.25,kasar,0.0301,0.9209,0.049,7.48,benar,
+eb88f8bfa4,2026-12-21T10:48:50,v2,ok,,"USER dasar t0l0l, otak lu dimana sih 🤬",mentionuser dasar tolol otak kamu dimana sih emoji_marah,8,0.0,ujaran_kebencian,0.0002,0.0063,0.9935,5.4,benar,
+1624db6340,2026-12-21T10:48:54,v2,ok,,wkwk film tadi lucu banget 😂,wkwk film tadi lucu banget emoji_tertawa,6,0.0,kasar,0.3586,0.6324,0.009,6.25,salah,bersih
+f84af4f8cc,2026-12-21T10:49:00,v2,ok,,"selamat pagi semua, jangan lupa sarapan ☀️",selamat pagi semua jangan lupa sarapan emoji_lain,7,0.0,bersih,0.7856,0.1944,0.0199,4.87,benar,

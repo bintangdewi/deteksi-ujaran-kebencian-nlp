@@ -1,0 +1,37 @@
+id,teks,label,pred_v1,bersih_v1,pred_v2,bersih_v2
+1,"@dinas_pu jalan di depan rumah saya berlubang, mohon segera diperbaiki 🙏",bersih,bersih,mentionuser jalan di depan rumah saya berlubang mohon segera diperbaiki,bersih,mentionuser jalan di depan rumah saya berlubang mohon segera diperbaiki emoji_senang
+2,"akhirnya hujan turun juga, adem banget 😊",bersih,bersih,akhirnya hujan turun juga adem banget,bersih,akhirnya hujan turun juga adem banget emoji_senang
+3,selamat ulang tahun @sari semoga sehat selalu ❤️,bersih,bersih,selamat ulang tahun mentionuser semoga sehat selalu,bersih,selamat ulang tahun mentionuser semoga sehat selalu emoji_cinta
+4,"macet parah di bypass pagi ini, hati hati ya teman teman",bersih,bersih,macet parah di bypass pagi ini hati hati ya teman teman,bersih,macet parah di bypass pagi ini hati hati ya teman teman
+5,anjing peliharaan saya baru saja melahirkan 3 anak 😍,bersih,bersih,anjing peliharaan saya baru saja melahirkan 3 anak,bersih,anjing peliharaan saya baru saja melahirkan 3 anak emoji_cinta
+6,wkwk film tadi lucu banget 😂,bersih,kasar,wkwk film tadi lucu banget,kasar,wkwk film tadi lucu banget emoji_tertawa
+7,pemerintah umumkan jadwal libur nasional tahun depan,bersih,bersih,pemerintah umumkan jadwal libur nasional tahun depan,bersih,pemerintah umumkan jadwal libur nasional tahun depan
+8,capek banget hari ini tapi senang tugas selesai 💪,bersih,bersih,cape banget hari ini tapi senang tugas selesai,bersih,cape banget hari ini tapi senang tugas selesai emoji_senang
+9,"mantap, timnas menang 2-0 malam ini 👏👏",bersih,bersih,mantap timnas menang 2 0 malam ini,bersih,mantap timnas menang 2 0 malam ini emoji_senang
+10,"kecewa sih pesanan telat, semoga besok lebih cepat",bersih,bersih,kecewa sih pesanan telat semoga besok lebih cepat,bersih,kecewa sih pesanan telat semoga besok lebih cepat
+11,rapat BEM diundur jam 4 sore ya,bersih,bersih,rapat badan eksekutif mahasiswa diundur jam 4 sore ya,bersih,rapat badan eksekutif mahasiswa diundur jam 4 sore ya
+12,harga cabai naik lagi di pasar 😟,bersih,bersih,harga cabai naik lagi di pasar,bersih,harga cabai naik lagi di pasar emoji_sedih
+13,anjir 😂😂 gue kira beneran,kasar,kasar,anjir gue kira benaran,kasar,anjir emoji_tertawa gue kira benaran
+14,"b4ngs4t, laptop gue mati pas mau submit tugas 😤",kasar,bersih,b4ngs4t laptop gue mati pas mau submit tugas,ujaran_kebencian,bangsat laptop gue mati pas mau submit tugas emoji_marah
+15,j4nc0k panas banget hari ini,kasar,bersih,j4nc0k panas banget hari ini,kasar,jancuk panas banget hari ini
+16,"asu, kehujanan lagi pulang kerja",kasar,ujaran_kebencian,anjing kehujanan lagi pulang kerja,ujaran_kebencian,anjing kehujanan lagi pulang kerja
+17,kampret 🤣 si kucing nyuri ikan lagi,kasar,ujaran_kebencian,kampret sih kucing mencuri ikan lagi,ujaran_kebencian,kampret emoji_tertawa sih kucing mencuri ikan lagi
+18,"taik lah, sinyal ilang terus dari tadi",kasar,kasar,tai lah sinyal hilang terus dari tadi,kasar,tai lah sinyal hilang terus dari tadi
+19,anjay keren parah gol nya 🔥,kasar,kasar,anjir keren parah gol nya,kasar,anjir keren parah gol nya emoji_lain
+20,"sial, dompet ketinggalan di kos 😭",kasar,kasar,sial dompet ketinggalan di kos,kasar,sial dompet ketinggalan di kos emoji_sedih
+21,"bangke, ban motor bocor lagi",kasar,kasar,bangkai ban motor bocor lagi,kasar,bangkai ban motor bocor lagi
+22,4nj1r ngakak bgt liat videonya 🤣,kasar,kasar,4nj1r tertawa banget lihat videonya,kasar,anjir tertawa banget lihat videonya emoji_tertawa
+23,goblok banget gue lupa bawa charger 😂,kasar,kasar,goblok banget gue lupa bawa charger,kasar,goblok banget gue lupa bawa charger emoji_tertawa
+24,"kampret, hp jatuh ke selokan",kasar,kasar,kampret handphone jatuh ke selokan,kasar,kampret handphone jatuh ke selokan
+25,"@rudi dasar t0l0l, otak lu dimana sih 🤬",ujaran_kebencian,ujaran_kebencian,mentionuser dasar t0l0l otak kamu dimana sih,ujaran_kebencian,mentionuser dasar tolol otak kamu dimana sih emoji_marah
+26,"kamu itu b0d0h banget, mending diam aja 🙄",ujaran_kebencian,ujaran_kebencian,kamu itu b0d0h banget mending diam saja,ujaran_kebencian,kamu itu bodoh banget mending diam saja emoji_ejek
+27,@andi muka lu kayak monyet 🐒 jijik gue 🤮,ujaran_kebencian,ujaran_kebencian,mentionuser muka kamu kayak monyet jijik gue,ujaran_kebencian,mentionuser muka kamu kayak monyet emoji_ejek jijik gue emoji_jijik
+28,"dasar banci lu, ga usah sok jago",ujaran_kebencian,ujaran_kebencian,dasar banci kamu tidak usah sok jago,ujaran_kebencian,dasar banci kamu tidak usah sok jago
+29,"@dewi lu tuh sampah, ga guna 😡",ujaran_kebencian,ujaran_kebencian,mentionuser kamu itu sampah tidak guna,ujaran_kebencian,mentionuser kamu itu sampah tidak guna emoji_marah
+30,orang kampung kayak kalian ga pantas tinggal di sini,ujaran_kebencian,ujaran_kebencian,orang kampung kayak kalian tidak pantas tinggal di sini,ujaran_kebencian,orang kampung kayak kalian tidak pantas tinggal di sini
+31,"kalian semua bodoh, pantas negara ini hancur 😡",ujaran_kebencian,ujaran_kebencian,kalian semua bodoh pantas negara ini hancur,ujaran_kebencian,kalian semua bodoh pantas negara ini hancur emoji_marah
+32,"@tono g0bl0k lu, kerja ga becus",ujaran_kebencian,ujaran_kebencian,mentionuser g0bl0k kamu kerja tidak becus,ujaran_kebencian,mentionuser goblok kamu kerja tidak becus
+33,dasar cebong kalian semua otak udang,ujaran_kebencian,ujaran_kebencian,dasar cebong kalian semua otak udang,ujaran_kebencian,dasar cebong kalian semua otak udang
+34,"@budi idiot, mending lu pergi aja dari sini 😒",ujaran_kebencian,ujaran_kebencian,mentionuser idiot mending kamu pergi saja dari sini,ujaran_kebencian,mentionuser idiot mending kamu pergi saja dari sini emoji_ejek
+35,"kamu jelek dan gendut, ga ada yang mau sama kamu 🤮",ujaran_kebencian,ujaran_kebencian,kamu jelek dan gendut tidak ada yang mau sama kamu,ujaran_kebencian,kamu jelek dan gendut tidak ada yang mau sama kamu emoji_jijik
+36,"dasar kadrun kalian, otaknya ga dipake",ujaran_kebencian,ujaran_kebencian,dasar kadrun kalian otaknya tidak dipakai,ujaran_kebencian,dasar kadrun kalian otaknya tidak dipakai

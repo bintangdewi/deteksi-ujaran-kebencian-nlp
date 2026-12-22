@@ -1,0 +1,4 @@
+varian,preprocessing,koreksi_umpan_balik_di_train,test_macro_f1,uji_baru_macro_f1,uji_baru_benar,koreksi_log_benar
+v1,v1,0,0.7932,0.855,31/36,0/5
+v2a (hanya perbaikan preprocessing),v2,0,0.7993,0.8879,32/36,1/5
+v2 (preprocessing + 5 koreksi),v2,5,0.7976,0.8879,32/36,5/5 (ikut dilatih)

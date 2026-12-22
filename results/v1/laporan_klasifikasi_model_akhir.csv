@@ -1,0 +1,7 @@
+,precision,recall,f1-score,support
+bersih,0.8589,0.8619,0.8604,572.0
+kasar,0.7179,0.6474,0.6809,173.0
+ujaran_kebencian,0.8271,0.8498,0.8383,546.0
+accuracy,0.828,0.828,0.828,0.828
+macro avg,0.8013,0.7864,0.7932,1291.0
+weighted avg,0.8266,0.828,0.827,1291.0

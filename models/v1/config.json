@@ -1,0 +1,52 @@
+{
+  "model_version": "v1",
+  "created": "2026-12-21T10:49:57",
+  "task": "klasifikasi 3 kelas tweet: bersih / kasar / ujaran_kebencian",
+  "preprocess_version": "v1",
+  "preprocess_module": "src/preprocess.py",
+  "kamus_alay": "data/raw/new_kamusalay.csv",
+  "seed": 42,
+  "preprocess_steps": [
+    "byte emoji -> token emoji",
+    "emoji Unicode tidak ditangani (terbuang)",
+    "USER -> mentionuser, URL -> tautanurl",
+    "hapus RT, case folding, &amp; -> dan, hapus #",
+    "angka >= 8 digit -> angkapanjang",
+    "-",
+    "huruf berulang >= 3 -> 1",
+    "hapus tanda baca, tokenisasi spasi",
+    "normalisasi kamus alay (token khusus dikecualikan)",
+    "tanpa stopword removal, tanpa stemming"
+  ],
+  "online_input_adapter": "@username -> USER, tautan -> URL, email/angka panjang disamarkan (src/inference.py)",
+  "split": "80/10/10 stratified, dedup teks bersih v1, konflik anotasi dibuang",
+  "n_train": 10328,
+  "n_val": 1291,
+  "n_test": 1291,
+  "n_feedback_added": 0,
+  "n_conflict_texts": 9,
+  "tfidf": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "token_pattern": "(?u)\\b\\w+\\b"
+  },
+  "n_features": 27467,
+  "classifier": "linear_svm",
+  "C": 0.25,
+  "class_weight": "balanced",
+  "calibrated": true,
+  "selection_metric": "macro-F1 validation",
+  "test_macro_f1": 0.7932,
+  "versions": {
+    "python": "3.13.18",
+    "sklearn": "1.9.1",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3"
+  },
+  "dataset": "Ibrohim & Budi (2019), CC BY-NC-SA 4.0"
+}

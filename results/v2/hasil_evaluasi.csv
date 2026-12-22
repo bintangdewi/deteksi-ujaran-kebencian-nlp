@@ -1,0 +1,3 @@
+versi,model,C,val_macro_f1,test_macro_f1,test_acc,recall_bersih,recall_kasar,recall_ujaran_kebencian,precision_bersih,precision_kasar,precision_ujaran_kebencian,terpilih
+v2,logreg,2.0,0.8099,0.7978,0.8242,0.8497,0.8035,0.804,0.882,0.6233,0.8491,False
+v2,linear_svm,0.25,0.8164,0.7989,0.828,0.8566,0.7168,0.8333,0.8657,0.6851,0.8364,True

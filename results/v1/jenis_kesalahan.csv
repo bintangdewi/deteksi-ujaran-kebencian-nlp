@@ -1,0 +1,7 @@
+pasangan,count
+bersih -> ujaran_kebencian,62
+ujaran_kebencian -> bersih,55
+kasar -> ujaran_kebencian,35
+ujaran_kebencian -> kasar,27
+kasar -> bersih,26
+bersih -> kasar,17
