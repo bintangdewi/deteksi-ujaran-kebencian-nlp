@@ -72,7 +72,7 @@ Aplikasi tersedia dalam dua bentuk yang memakai model, aturan preprocessing, val
 
 | Bentuk | Cara membuka | Catatan |
 |---|---|---|
-| **Web (GitHub Pages)** | `https://<username>.github.io/<nama-repo>/` | Berjalan di browser tanpa server. Model diekspor ke `docs/model/*.json` oleh `src/export_web.py`. Log & koreksi tersimpan di browser dan bisa diunduh sebagai CSV |
+| **Web (GitHub Pages)** | `https://bintangdewi.github.io/deteksi-ujaran-kebencian-nlp/` | Berjalan di browser tanpa server. Model diekspor ke `docs/model/*.json` oleh `src/export_web.py`. Log & koreksi tersimpan di browser dan bisa diunduh sebagai CSV |
 | **Streamlit (lokal)** | `streamlit run app.py` | Log langsung ditulis ke `logs/log_demo.csv` |
 
 Kesamaan versi web dengan Python diuji pada 1.351 teks (test + data uji baru + log + kasus khusus):
@@ -85,7 +85,7 @@ python tests/parity_test.py && node tests/parity_test.js
 1. Push repositori ke GitHub (lihat perintah di bawah).
 2. Di GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch**.
 3. Pilih branch **main** dan folder **/docs**, lalu **Save**.
-4. Tunggu ±1 menit; alamatnya muncul di halaman yang sama: `https://<username>.github.io/<nama-repo>/`.
+4. Tunggu ±1 menit; alamatnya muncul di halaman yang sama: `https://bintangdewi.github.io/deteksi-ujaran-kebencian-nlp/`.
 
 Jika model dilatih ulang, jalankan `python src/export_web.py` lalu push lagi agar versi web ikut diperbarui.
 
@@ -95,12 +95,12 @@ Jika model dilatih ulang, jalankan `python src/export_web.py` lalu push lagi aga
 # unggah pertama kali (dari folder hasil ekstrak zip):
 git init && git add . && git commit -m "Pipeline offline-online, model v1 dan v2"
 git branch -M main && git tag model-v1 && git tag model-v2
-git remote add origin https://github.com/<username>/<nama-repo>.git
+git remote add origin https://github.com/bintangdewi/deteksi-ujaran-kebencian-nlp.git
 git push -u origin main --tags
 
 # memakai repositori:
-git clone https://github.com/<username>/<nama-repo>.git
-cd <nama-repo>
+git clone https://github.com/bintangdewi/deteksi-ujaran-kebencian-nlp.git
+cd deteksi-ujaran-kebencian-nlp
 pip install -r requirements.txt        # gunakan versi yang sama agar model.joblib termuat
 ```
 
